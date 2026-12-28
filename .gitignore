@@ -1,0 +1,27 @@
+# Betriebssystem und Editoren
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/
+
+# Python und Zwischenstände der Berechnung
+__pycache__/
+*.pyc
+.venv/
+build/
+tmp/
+
+# Große Ausgangsdaten: stammen von der NASA, gehören nicht hierher
+rohdaten/
+*.tif
+*.tiff
+*.img
+*.jp2
+*.lbl
+
+# Zugangsdaten, vorsorglich
+.env
+.env.*
+*.pem
+*.key
